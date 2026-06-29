@@ -1,4 +1,4 @@
-# CLAUDE.md — CodeReview Bot
+﻿# CLAUDE.md — CodeReview Bot
 
 ## Project Description
 

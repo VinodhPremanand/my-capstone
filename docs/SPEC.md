@@ -1,4 +1,4 @@
-# CodeReview Bot — Formal Specification
+﻿# CodeReview Bot — Formal Specification
 
 **Version:** 1.0  
 **Date:** 2026-06-29  
